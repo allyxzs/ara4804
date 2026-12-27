@@ -1,0 +1,33 @@
+{
+ "n": 4804,
+ "name": "Fashion History Curator",
+ "function": "fashion history curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#5390d9",
+ "layout": "vitrine",
+ "port": 48040,
+ "defaults": [
+  30.0,
+  7.5,
+  2.0,
+  6.0
+ ],
+ "result": [
+  22.5,
+  3.75,
+  19.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (eras and garments)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M34 20 h52 M60 20 v18 M38 92 q22 -34 44 0 M30 100 h60\" fill=\"none\" stroke=\"#5390d9\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"46\" r=\"7\" fill=\"#5390d9\"/></svg>"
+}
